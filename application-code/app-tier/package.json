@@ -1,0 +1,18 @@
+{
+  "name": "aws-3tier-app-layer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js application tier for the AWS three-tier web application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT-0",
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.1198.0",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.27.0"
+  }
+}

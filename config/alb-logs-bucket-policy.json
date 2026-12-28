@@ -1,0 +1,15 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowLoadBalancerAccessLogs",
+      "Effect": "Allow",
+      "Principal": { "Service": "logdelivery.elasticloadbalancing.amazonaws.com" },
+      "Action": "s3:PutObject",
+      "Resource": [
+        "arn:aws:s3:::YOUR_LOG_BUCKET/alb-logs/external/AWSLogs/YOUR_ACCOUNT_ID/*",
+        "arn:aws:s3:::YOUR_LOG_BUCKET/alb-logs/internal/AWSLogs/YOUR_ACCOUNT_ID/*"
+      ]
+    }
+  ]
+}
