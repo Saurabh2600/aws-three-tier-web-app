@@ -148,4 +148,3 @@ The application code started as the [AWS three-tier workshop sample](https://git
 ## Credits and license
 
 - Application code: [aws-samples/aws-three-tier-web-architecture-workshop](https://github.com/aws-samples/aws-three-tier-web-architecture-workshop), under the [MIT-0 license](LICENSE)
-- Project design, monitoring and security steps, and screenshots: [K21 Academy](https://k21academy.com) AWS Three-Tier Web Application project
