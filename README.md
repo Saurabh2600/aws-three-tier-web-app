@@ -140,9 +140,9 @@ The application code started as the [AWS three-tier workshop sample](https://git
 
 ## Possible next steps
 
-- HTTPS on the external load balancer with a certificate from ACM, and AWS WAF in front of it
-- The whole environment defined in CloudFormation or Terraform
-- A pipeline that builds a new AMI and starts an instance refresh on each release
+- HTTPS on the external load balancer with a certificate from ACM, and AWS WAF in front of it.
+- The whole environment defined in CloudFormation or Terraform.
+- A pipeline that builds a new AMI and starts an instance refresh on each release.
 - Automatic rotation of the database password (the app reads the secret once, when it first connects)
 
 ## Credits and license
